@@ -15,14 +15,13 @@
 I'm a DevOps & software engineer and Computer Engineering student based in Timişoara, Romania. I work on cloud infrastructure with Azure and Terraform, and bring backend and data engineering experience from Nokia (ETL pipelines, automation, on-premise infrastructure). I also build freelance full-stack apps that run in production. Backed by a foundation in algorithmic problem-solving and competitive programming, I enjoy turning complex architectural challenges into clean, production-ready systems.
 
 - 🔭 Currently working as a **DevOps Engineer Intern @ Porsche Engineering** (Azure, Terraform)
-- ⚙️ Previously **Software Engineer Intern @ Nokia Networks** — Python ETL pipelines (up to 13M rows), Selenium automation, VM monitoring, Jenkins & Power BI
+- ⚙️ Previously **Software Engineer Intern @ Nokia Networks** — Python ETL pipelines, Selenium automation, VM monitoring, Jenkins & Power BI
 - 🤖 Completed an **AI & Machine Learning traineeship @ Bitdefender** with LigaAC Labs (Data Science, Classical ML, Deep Learning with TensorFlow)
 - 🏆 **1st Place — iTEC 2026 Hackathon** (Web Development Track)
 - 🥉 Multiple national informatics & digital innovation olympiad medals
 - 💼 Freelance full-stack developer — e-commerce and CMS platforms live in production
 - 🌱 Currently deepening my skills in **cloud infrastructure, IaC & System Architecture**
-- 💬 Ask me about Azure/Terraform, Docker & CI/CD, FastAPI/Node.js backends, or system design
-
+  
 ---
 
 ## 🛠️ Tech Stack
